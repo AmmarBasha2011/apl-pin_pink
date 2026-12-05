@@ -1,0 +1,20 @@
+{
+  "name": "pin_pink",
+  "package": "pin-pink",
+  "version": "1.0.0",
+  "title": "مكتبة pin_pink — مكتبة pink للغة APL للغة APL",
+  "description": "مكتبة pink للغة APL. كلمات عربية للغة APL تلف حزمة pink.",
+  "entry": "pin_pink_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pin-pink"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pin_pink"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pin_pink"
+}
